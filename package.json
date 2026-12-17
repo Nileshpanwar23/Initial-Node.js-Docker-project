@@ -1,0 +1,9 @@
+{
+  "name": "node-express-deployment-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dockerized Express API for recording sample deployment requests",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": { "express": "^4.21.2" }
+}

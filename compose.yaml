@@ -1,0 +1,9 @@
+services:
+  node-deployment-api:
+    build: .
+    container_name: node-deployment-api
+    ports:
+      - "3000:3000"
+    environment:
+      APP_ENV: docker
+    restart: unless-stopped
